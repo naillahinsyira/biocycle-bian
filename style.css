@@ -454,3 +454,9 @@ h1, h2, h3, p { margin-top: 0; }
     grid-template-columns: 1fr;
   }
 }
+.impact-grid .impact-card,
+.impact-card.impact-fresh-maggot {
+  background-color: #d9ead8;
+  border: 1px solid #b8d3b6;
+  border-radius: 16px;
+}
