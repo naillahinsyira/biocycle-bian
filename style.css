@@ -460,16 +460,18 @@ h1, h2, h3, p { margin-top: 0; }
   border: 1px solid #b8d3b6;
   border-radius: 16px;
 }
-.hero [class*="fresh-maggot"],
-.hero [class*="fresh_maggot"],
-[class*="hero"] [class*="fresh-maggot"] {
-  background-color: #6b9e70 !important;
+.hero [class*="grid"] > div:last-child > *:last-child,
+.hero [class*="card"]:last-child,
+.hero [class*="stat"]:last-child,
+.hero [class*="item"]:last-child {
+  background-color: #265934 !important;
+  border-color: #265934 !important;
   color: #ffffff !important;
-  border-radius: 12px;
 }
 
-.hero [class*="fresh-maggot"] *,
-.hero [class*="fresh_maggot"] *,
-[class*="hero"] [class*="fresh-maggot"] * {
+.hero [class*="grid"] > div:last-child > *:last-child *,
+.hero [class*="card"]:last-child *,
+.hero [class*="stat"]:last-child *,
+.hero [class*="item"]:last-child * {
   color: #ffffff !important;
 }
